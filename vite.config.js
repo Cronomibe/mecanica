@@ -1,7 +1,7 @@
 import { defineConfig } from 'vite'
-import react from '@vitejs/plugin-react'
+import react from '@vitejs/plugin-react' // ou o plugin que você estiver usando
 
-// https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
+  base: "/mecanica/", // <--- ADICIONE ESTA LINHA EXATAMENTE ASSIM
 })
